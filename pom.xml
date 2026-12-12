@@ -84,6 +84,11 @@
              version the moment kordamp ships the fix. -->
         <ikonli.version>12.3.1</ikonli.version>
         <ikonli-javafx.version>12.3.1-ike-1</ikonli-javafx.version>
+        <!-- The standard menus, their glyphs, the Window menu and the macOS app menu of IKE's desktop
+             applications (IKE-Network/ike-desktop), which started as komet-desktop's own
+             (IKE-Network/ike-issues#1464). It is built against the JavaFX and ikonli versions pinned
+             here: move it with them. -->
+        <ike-desktop.version>3</ike-desktop.version>
         <java.version>27</java.version>
         <!-- 27 or later, never the 26.x line: opening a concept window ("Open in workspace")
              deterministically corrupts JavaFX's looked-up-color resolution app-wide on every
@@ -924,6 +929,12 @@
                 <groupId>org.junit.platform</groupId>
                 <artifactId>junit-platform-console</artifactId>
                 <version>${junit-platform.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>network.ike.desktop</groupId>
+                <artifactId>ike-desktop</artifactId>
+                <version>${ike-desktop.version}</version>
             </dependency>
 
             <dependency>
