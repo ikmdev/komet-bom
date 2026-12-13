@@ -88,7 +88,7 @@
              applications (IKE-Network/ike-desktop), which started as komet-desktop's own
              (IKE-Network/ike-issues#1464). It is built against the JavaFX and ikonli versions pinned
              here: move it with them. -->
-        <ike-desktop.version>3</ike-desktop.version>
+        <ike-desktop.version>4</ike-desktop.version>
         <java.version>27</java.version>
         <!-- 27 or later, never the 26.x line: opening a concept window ("Open in workspace")
              deterministically corrupts JavaFX's looked-up-color resolution app-wide on every
